@@ -1,4 +1,12 @@
-To download and install JICUnit you currently have the following option.
+To download and install JICUnit you currently have the following options.
+
+# Plain-old JAR
+Download the following JAR and put it on your test classpath:
+
+* [`jicunit-framework.jar`]
+* [`junit.jar`](http://bit.ly/My9IXz)
+* [`hamcrest-core.jar`](http://bit.ly/1gbl25b) needed by JUnit 
+
 
 # Maven
 
