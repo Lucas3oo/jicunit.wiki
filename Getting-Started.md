@@ -169,4 +169,6 @@ Configure the Container URL to launch the tests with at Preference->Java-JICUnit
 
 Right click any test package, test class or test method in the 'Package Explorer' and select the menu item called 'Run As->JICUnit Test (in-container)'
 
-Alternative it is possible to simple set the system property called 'jicunit.url' for any JUnit launch configuration. E.g from main menu select 'Run->Run Configurations...', create a new JUnit launch configuration and under the 'Arguments' tab enter the system property `-Djicunit.url=http://localhost:7001/jicunit/tests` in the 'VM arguments'.
+Alternative it is possible to simple set the system property called 'jicunit.url' for any JUnit launch configuration. 
+
+E.g from main menu select 'Run->Run Configurations...', create a new JUnit launch configuration and under the 'Arguments' tab enter the system property -Djicunit.url=http://localhost:7001/jicunit/tests in the 'VM arguments'.
