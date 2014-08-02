@@ -7,6 +7,7 @@ In short these are the steps needed to get started:
 * Build and deploy the test WAR using context URL of e.g 'jicunit'
 * Goto the web test runner at e.g http://localhost:7001/jicunit
 * or Configure Maven Surefire plugin with a system property pointing to e.g http://localhost:7001/jicunit/tests
+* or use the Eclipse plugin
 
 ## Configure the WAR project
 Here is a snippet for a sample WAR project:
