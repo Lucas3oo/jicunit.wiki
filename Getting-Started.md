@@ -106,7 +106,7 @@ import org.junit.runner.RunWith;
 public class TestMinimalSampleJunit4 {
   @Test
   public void testDoSomething() throws Exception {
-    System.out.println("hello world JUnit4"  + " using thread " + Thread.currentThread().getName());
+    System.out.println("hello world JUnit4");
   }
 }
 ```
@@ -119,7 +119,7 @@ import org.jicunit.framework.JicUnitTestCase;
 
 public class TestMinimalSampleJunit3 extends JicUnitTestCase {
   public void testDoSomething() throws Exception {
-    System.out.println("hello world JUnit3" + " using thread " + Thread.currentThread().getName());
+    System.out.println("hello world JUnit3");
   }
 }
 ```
