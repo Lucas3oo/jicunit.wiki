@@ -28,3 +28,6 @@ Download the following JAR and put it on your test classpath:
 * [`hamcrest-core.jar`](http://central.maven.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar) needed by JUnit 
 * [`trinidad-api.jar`](http://central.maven.org/maven2/org/apache/myfaces/trinidad/trinidad-api/2.1.0/trinidad-api-2.1.0.jar)
 * [`trinidad-impl.jar`](http://central.maven.org/maven2/org/apache/myfaces/trinidad/trinidad-impl/2.1.0/trinidad-impl-2.1.0.jar)
+
+# Eclipse plugin
+Download the Eclipse plugin org.jicunit_1.0.0.jar and save it under Eclipse's plugin folder. Restart Eclipse.
