@@ -7,7 +7,7 @@ Welcome to the jicunit wiki!
   * [[1.0|1.0-release-notes]] - (unreleased)
 
 ## Overview
-JICUnit is a Java testing framework for JEE in-container testing. JICUnit is inspired by JUnitEE and Jakarta Cactus, both which are not developed any more.
+JICUnit is a Java testing framework for JEE in-container testing based on JUnit. JICUnit is inspired by JUnitEE and Jakarta Cactus, both which are not developed any more.
 
 In short the JUnit tests are packaged in a test WAR and deployed to the JEE container. 
 
