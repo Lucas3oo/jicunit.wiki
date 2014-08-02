@@ -94,7 +94,7 @@ Here is a snippet for a sample WAR project:
 
 ## Write test
 ### JUnit4
-For JUnit4 add the JICUnit runner to any test that shall execute in-contianer.
+For JUnit4 tests add the JICUnit runner to any test that shall execute in-contianer. It is possible to add the `@RunWith` annotation a super class. For more advanced samples see [[Advanced Topics]].
 Small sample:
 ```java
 import org.jicunit.framework.JicUnitRunner;
@@ -111,7 +111,7 @@ public class TestMinimalSampleJunit4 {
 ```
 
 ### JUnit3
-For JUnit3 the test must inherit from the JICUnit base class.
+Using JUnit3 the test must extend from the JICUnit base class.
 Small sample:
 ```java
 import org.jicunit.framework.JicUnitTestCase;
@@ -123,11 +123,12 @@ public class TestMinimalSampleJunit3 extends JicUnitTestCase {
 }
 ```
 
-## Configure Maven Failsafe plugin
+## Execute tests from Maven
+First configure Maven Failsafe plugin.
 This snippet assumes that the test WAR is deployed at http://localhost:7001/jicunit
 In sample-war folder do "mvn -P run-tests verify" to execute the tests.
-The difference between Failsafe plugin and Surefire plugin is only that when using the Failsafe plugin the build won't fail in case there is a failure in the tests. So Failsafe plugin is better to us in integration test build in for instance Hudson.
-The test reports from Surefire plugin and Failsafe plugin follow the same format and are parable by for instance Hudson.
+The difference between Failsafe plugin and Surefire plugin is only that when using the Failsafe plugin the build won't fail in case there is a failure in the tests. So Failsafe plugin is better to us in integration test builds in for instance Hudson.
+The test report from Surefire plugin and Failsafe plugin follows the same format and are parable by for instance Hudson.
 ```xml
 <profile>
   <id>run-tests</id>
@@ -159,5 +160,12 @@ The test reports from Surefire plugin and Failsafe plugin follow the same format
     </plugins>
   </build>
 </profile>
-
 ```
+
+## Execute tests from Eclipse
+First install the JICUnit Eclipse plugin, see [[Download-and-Install]].
+Configure the Container URL to launch the tests with at Preference->Java-JICUnit. Typically 'http://localhost:7001/jicunit/tests'
+
+Right click any test package, test class or test method in the 'Package Explorer' and select the menu item called 'Run As->JICUnit Test (in-container)'
+
+Alternative it is possible to simple set the system property called 'jicunit.url' for any JUnit launch configuration. E.g from main menu select 'Run->Run Configurations...', create a new JUnit launch configuration and under the 'Arguments' tab enter the system property -Djicunit.url=http://localhost:7001/jicunit/tests in the 'VM arguments'.
