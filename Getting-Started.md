@@ -122,3 +122,40 @@ public class TestMinimalSampleJunit3 extends JicUnitTestCase {
   }
 }
 ```
+
+## Configure Maven Failsafe plugin to execute the tests. 
+This snippet assumes that the test WAR is deployed at http://localhost:7001/jicunit
+```xml
+<profile>
+  <!-- in sample-war folder do "mvn -P run-tests verify" -->
+  <id>run-tests</id>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-failsafe-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>execute-integration-tests</id>
+            <phase>integration-test</phase>
+            <goals>
+              <goal>integration-test</goal>
+            </goals>
+            <configuration>
+              <includes>
+                <include>**/*Test.java</include>
+                <include>**/Test*.java</include>
+              </includes>
+              <systemPropertyVariables>
+                <jicunit.url>http://localhost:7001/jicunit/tests</jicunit.url>
+              </systemPropertyVariables>
+              <forkedProcessTimeoutInSeconds>7200</forkedProcessTimeoutInSeconds>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+</profile>
+
+```
