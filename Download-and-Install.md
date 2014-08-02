@@ -2,12 +2,18 @@ To download and install JICUnit you currently have the following options.
 
 # Maven
 
-Add a dependency to `org.jicunit:jicunit-framework` in `compile` scope. `compile` is used so that the jicunit-gramework JAR gets pulled into the WAR. Also JUnit JAR (`junit:junit`) should have `compile` scope since that JAR is also needed in the WAR. 
+Add a dependency to `org.jicunit:jicunit-framework` using `compile` scope in the test WAR project. Scope `compile` is used so that the `jicunit-framework.jar` JAR gets pulled into the WAR. Also JUnit JAR (`junit:junit`) should have `compile` scope since that JAR is also needed in the WAR. 
 
     <dependency>
       <groupId>org.jicunit</groupId>
       <artifactId>jicunit-framework</artifactId>
       <version>1.0</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>4.11</version>
       <scope>compile</scope>
     </dependency>
 
@@ -18,5 +24,7 @@ The `org.jicunit:jicunit-framework` artifact depends on `junit:junit`,  `org.apa
 Download the following JAR and put it on your test classpath:
 
 * `jicunit-framework.jar`
-* [`junit.jar`](http://bit.ly/My9IXz)
-* [`hamcrest-core.jar`](http://bit.ly/1gbl25b) needed by JUnit 
+* [`junit.jar`](http://central.maven.org/maven2/junit/junit/4.11/junit-4.11.jar)
+* [`hamcrest-core.jar`](http://central.maven.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar) needed by JUnit 
+* [`trinidad-api.jar`](http://central.maven.org/maven2/org/apache/myfaces/trinidad/trinidad-api/2.1.0/trinidad-api-2.1.0.jar)
+* [`trinidad-impl.jar`](http://central.maven.org/maven2/org/apache/myfaces/trinidad/trinidad-impl/2.1.0/trinidad-impl-2.1.0.jar)
