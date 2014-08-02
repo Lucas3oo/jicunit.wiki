@@ -164,7 +164,7 @@ The test report from Surefire plugin and Failsafe plugin follows the same format
 ```
 
 ## Execute tests from Eclipse
-First install the JICUnit Eclipse plugin, see [[Download-and-Install]].
+First install the JICUnit Eclipse plugin, see [[Download and Install]].
 Configure the Container URL to launch the tests with at Preference->Java-JICUnit. Typically 'http://localhost:7001/jicunit/tests'
 
 Right click any test package, test class or test method in the 'Package Explorer' and select the menu item called 'Run As->JICUnit Test (in-container)'
