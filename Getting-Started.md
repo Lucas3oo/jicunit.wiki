@@ -123,11 +123,13 @@ public class TestMinimalSampleJunit3 extends JicUnitTestCase {
 }
 ```
 
-## Configure Maven Failsafe plugin to execute the tests. 
+## Configure Maven Failsafe plugin
 This snippet assumes that the test WAR is deployed at http://localhost:7001/jicunit
+In sample-war folder do "mvn -P run-tests verify" to execute the tests.
+The difference between Failsafe plugin and Surefire plugin is only that when using the Failsafe plugin the build won't fail in case there is a failure in the tests. So Failsafe plugin is better to us in integration test build in for instance Hudson.
+The test reports from Surefire plugin and Failsafe plugin follow the same format and are parable by for instance Hudson.
 ```xml
 <profile>
-  <!-- in sample-war folder do "mvn -P run-tests verify" -->
   <id>run-tests</id>
   <build>
     <plugins>
