@@ -1,4 +1,3 @@
-Welcome to the jicunit wiki!
 
 * [[Download and Install]]
 * [[Getting Started]]
