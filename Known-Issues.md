@@ -1,2 +1,2 @@
 1. The tests are executed one by one in the container. This means that any methods annotated with `@BeforeClass` and `@AfterClass` will run for every test instead once for each suite.
-2. Any static initializing in the test class will also run on the client side since the class will be loaded at the client too. So the best is to place such code in setUp() or in any method annotated with `@Before` or `@BeforeClass`.
+2. Any static initializing in the test class will also run on the client side since the class will be loaded at the client too. So the best is to place such code in `setUp()` or in any method annotated with `@Before` or `@BeforeClass`.
