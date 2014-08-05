@@ -1,7 +1,7 @@
-
 * [[Download and Install]]
 * [[Getting Started]]
 * [[Advanced Topics]]
+* [[Known Issues]]
 * Release Notes
   * [[1.0|1.0-release-notes]] - (unreleased)
 
