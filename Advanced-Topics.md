@@ -89,4 +89,4 @@ public class TestSampleJunit4Parameterized {
 }
 ```
 
-There is one quirk with parameterized tests. A single test in a test class can not be run unless the complete class has been run once before. The difficulty is to predict the exact name of the test.
+There is one quirk with parameterized tests. A single test in a test class can not be run unless the complete class has been run once before in Eclipse. The difficulty is to predict the exact name of the test.
