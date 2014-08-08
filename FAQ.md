@@ -12,4 +12,4 @@ To run the test from the local env just use any JUnit runner and set the system 
 `-Djicunit.url=http://localhost/my-test-war/tests`
 
 ### My JEE server does not properly support web fragments, what shall I do?
-It should be possible to simply copy/past the settings in the `web-fragment.xml` inside `jicunit-framework.jar` into the `web.xml` of the test WAR.
+It should be possible to simply copy/past the settings in the `web-fragment.xml` in `jicunit-framework.jar` into the `web.xml` of the test WAR.
