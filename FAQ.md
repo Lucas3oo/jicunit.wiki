@@ -11,5 +11,9 @@ To run the test from the local env just use any JUnit runner and set the system 
 `-Djicunit.url` to be the URL where the test WAR is deployed, e.g.  
 `-Djicunit.url=http://localhost/my-test-war/tests`
 
+### I do not use Eclipse,can I still run the test from my IDE?
+Yes, of course. Just make sure to add the the system property `-Djicunit.url` when you launch the test runner in the IDE.
+
 ### My JEE server does not properly support web fragments, what shall I do?
 It should be possible to simply copy/past the settings in the `web-fragment.xml` in `jicunit-framework.jar` into the `web.xml` of the test WAR.
+
