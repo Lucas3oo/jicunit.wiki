@@ -1,3 +1,7 @@
+* [[#Runners]]
+* [[Categories]]
+* [[#Parameterized tests]]
+
 # Runners 
 If some other runner is also needed to be used then it is possible to indicate that using the JICUnit annotation `org.jicunit.framework.RunInContainerWith`. When JICUnit's runner executes in the container it will look at the annotation and then tell JUnit to use that instead of the default.
 
