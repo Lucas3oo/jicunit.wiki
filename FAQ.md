@@ -8,6 +8,7 @@ com.example.jicunit.sample.MinimalSampleTest
 `
 
 To run the test from the local env just use any JUnit runner and set the system property
+
 `-Djicunit.url` to be the URL where the test WAR is deployed, e.g `-Djicunit.url=http://localhost/my-test-war/tests`
 
 ### My JEE server does not properly support web fragments, what shall I do?
