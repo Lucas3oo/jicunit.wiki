@@ -28,7 +28,7 @@ Here is a snippet for a sample WAR project:
     <dependency>
       <groupId>org.jicunit</groupId>
       <artifactId>jicunit-framework</artifactId>
-      <version>1.0</version>
+      <version>1.0.0</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
@@ -55,7 +55,7 @@ Here is a snippet for a sample WAR project:
       <plugin>
         <groupId>org.jicunit</groupId>
         <artifactId>jicunit-maven-plugin</artifactId>
-        <version>1.0</version>
+        <version>1.0.0</version>
         <executions>
           <execution>
             <id>jicunit-enabling-war</id>
