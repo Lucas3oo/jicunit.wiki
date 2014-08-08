@@ -3,6 +3,7 @@
 * [[Advanced Topics]]
 * [[Known Issues]]
 * [[FAQ]]
+* [JavaDoc](http://lucas3oo.github.io/jicunit/)
 * Release Notes
   * [[1.0.0|1.0.0-release-notes]] - (unreleased)
 
