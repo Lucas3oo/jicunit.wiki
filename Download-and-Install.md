@@ -30,4 +30,4 @@ Download the following JAR and put it on your test classpath:
 * [`trinidad-impl.jar`](http://central.maven.org/maven2/org/apache/myfaces/trinidad/trinidad-impl/2.1.0/trinidad-impl-2.1.0.jar)
 
 # Eclipse plugin
-Download the Eclipse plugin org.jicunit_1.0.0.jar and save it under Eclipse's plugin folder. Restart Eclipse.
+Download the Eclipse plugin [org.jicunit_1.0.0.jar](https://github.com/Lucas3oo/jicunit/blob/gh-pages/dist/org.jicunit_1.0.0.jar) and save it under Eclipse's plugin folder. Restart Eclipse.
