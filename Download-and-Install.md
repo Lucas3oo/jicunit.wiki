@@ -7,7 +7,7 @@ Add a dependency to `org.jicunit:jicunit-framework` using `compile` scope in the
     <dependency>
       <groupId>org.jicunit</groupId>
       <artifactId>jicunit-framework</artifactId>
-      <version>1.0.0</version>
+      <version>0.0.1</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
