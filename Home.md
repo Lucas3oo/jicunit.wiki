@@ -5,7 +5,7 @@
 * [[FAQ]]
 * [JavaDoc](http://lucas3oo.github.io/jicunit/apidoc)
 * Release Notes
-  * [[1.0.0|1.0.0-release-notes]] - (unreleased)
+  * [[0.0.1|0.0.1-release-notes]] - (beta release)
 
 ## Overview
 JICUnit is a Java testing framework for JEE in-container testing based on [JUnit](http://junit.org). JICUnit is inspired by [JUnitEE](http://www.junitee.org)/[JUnitEEv2](http://junite2.sourceforge.net) and [Jakarta Cactus](https://jakarta.apache.org/cactus/), both which are not developed any more.
