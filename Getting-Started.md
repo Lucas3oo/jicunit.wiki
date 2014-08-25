@@ -28,7 +28,7 @@ Here is a snippet for a sample WAR project:
     <dependency>
       <groupId>org.jicunit</groupId>
       <artifactId>jicunit-framework</artifactId>
-      <version>0.0.2</version>
+      <version>0.1.0</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
