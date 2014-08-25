@@ -83,7 +83,7 @@ public class TestSampleJunit4Parameterized {
   @Parameters(name = "{index}: FunkyData: {0}")
   public static Iterable<Object[]> data() {
     return Arrays.asList(
-        new Object[][] {{"Funky4711"},{"Nice Duded"}});
+        new Object[][] {{"Funky4711"},{"JICUnit rocks!"}});
   }  
 
   @Test
