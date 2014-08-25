@@ -1,5 +1,5 @@
 ### I am not using Maven, can I still use JICUnit?
-Yes, of course. Just make sure that `jicunit-framework.jar`, `junit.jar`, `hamcrest-core.jar`, `trinidad-api.jar` and `trinidad-impl.jar` get included in the WAR.
+Yes, of course. Just make sure that `jicunit-framework.jar`, `junit.jar`, `hamcrest-core.jar` and `primefaces.jar` get included in the WAR.
 
 In order to use the Web GUI runner there must be a file in the web app called `test-suites.txt` that list all the test classes that should be displayed in the GUI. E.g
 ```
@@ -17,3 +17,12 @@ Yes, of course. Just make sure to add the the system property `-Djicunit.url` wh
 ### My JEE server does not properly support web fragments, what shall I do?
 It should be possible to simply copy/past the settings in the `web-fragment.xml` in `jicunit-framework.jar` into the `web.xml` of the test WAR.
 
+### How do I enable Chuck Norris the programmer facts in the web runner GUI?
+Add this to the web.xml:
+```xml
+  <context-param>
+    <description>Enable Chuck Norris the programmer</description>
+    <param-name>org.jicunit.framework.theme</param-name>
+    <param-value>chucknorris</param-value>
+  </context-param>
+```
