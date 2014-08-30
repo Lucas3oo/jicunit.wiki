@@ -10,7 +10,7 @@ In short these are the steps needed to get started:
 * or use the Eclipse plugin
 
 ## Configure the WAR project
-Here is a snippet for a sample WAR project:
+Here is a Maven POM snippet for a sample WAR project:
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" 
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
