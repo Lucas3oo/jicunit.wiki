@@ -42,6 +42,7 @@ public class Junit4CategorySuite {
 }
 ```
 
+And the test class used in the suite:
 ```java
 import org.jicunit.framework.JicUnitRunner;
 import org.junit.Test;
@@ -62,6 +63,8 @@ public class TestSampleJunit4Category {
   }
 }
 ```
+
+To run selected categories using Maven Surefire plugin see http://maven.apache.org/surefire/maven-surefire-plugin/examples/junit.html#Using_JUnit_Categories
 
 # Parameterized tests
 Small sample of Parameterized test that will execute in-container:
