@@ -26,3 +26,6 @@ Add this to the web.xml:
     <param-value>chucknorris</param-value>
   </context-param>
 ```
+
+### How can I separate Unit (Module) test from Integration tests?
+One easy way is to an marker interface for integration test that you mark all integration tests with using the JUnit4 `@Category` annotation. See this page: http://www.agile-engineering.net/2012/04/unit-and-integration-tests-with-maven.html for in-depth setup using Maven.
