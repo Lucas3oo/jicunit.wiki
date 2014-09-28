@@ -11,7 +11,7 @@ Web runner GUI:
 * Added optional Chuck Norris the programmer facts, by popular request. 
 
 ## 0.0.3 - 0.0.4
-Improved layout in the web winner GUI.
+Improved layout in the web runner GUI.
 
 ## 0.0.2
 Added a simpler JSF web based GUI side by side with the Trinidad based one. Trinidad seem to have some issues in some app servers.
