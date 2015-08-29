@@ -1,3 +1,6 @@
+## 0.1.2
+* Fix issue on Windows with line endings in the parsing of stacktraces.
+
 ## 0.1.1
 * Improved exception message in case the test class isn't valid. (E.g. test methods not public, etc).
 
