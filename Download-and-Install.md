@@ -23,7 +23,7 @@ The `org.jicunit:jicunit-framework` artifact depends on `junit:junit` and  `org.
 # Plain-old JAR
 Download the following JAR and put it on your test classpath:
 
-* [`jicunit-framework.jar`](http://repo1.maven.org/maven2/org/jicunit/jicunit-framework/0.1.2/jicunit-framework-0.1.0.jar)
+* [`jicunit-framework.jar`](http://repo1.maven.org/maven2/org/jicunit/jicunit-framework/0.1.2/jicunit-framework-0.1.2.jar)
 * [`junit.jar`](http://central.maven.org/maven2/junit/junit/4.11/junit-4.11.jar)
 * [`hamcrest-core.jar`](http://central.maven.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar) needed by JUnit 
 * [`primefaces.jar`](http://repo1.maven.org/maven2/org/primefaces/primefaces/5.0/primefaces-5.0.jar)
