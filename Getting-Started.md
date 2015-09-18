@@ -93,7 +93,7 @@ Here is a Maven POM snippet for a sample WAR project:
 </project>
 ```
 
-## Write test
+## Write tests
 ### JUnit4
 For JUnit4 tests add the JICUnit runner to any test that shall execute in-contianer. It is possible to add the `@RunWith` annotation a super class. For more advanced samples see [[Advanced Topics]].
 Small sample:
