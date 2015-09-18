@@ -126,10 +126,10 @@ public class TestMinimalSampleJunit3 extends JicUnitTestCase {
 
 ## Execute tests from Maven
 First configure Maven Failsafe plugin.
-This snippet assumes that the test WAR is deployed at http://localhost:7001/jicunit
+This snippet assumes that the test WAR is deployed at http://localhost:7001/jicunit.
 In sample-war folder do "mvn -P run-tests verify" to execute the tests.
-The difference between Failsafe plugin and Surefire plugin is only that when using the Failsafe plugin the build won't fail in case there is a failure in the tests. So Failsafe plugin is better to us in integration test builds in for instance Hudson.
-The test report from Surefire plugin and Failsafe plugin follows the same format and are parable by for instance Hudson.
+The difference between Failsafe plugin and Surefire plugin is only that when using the Failsafe plugin the build won't fail in case there is a failure in the tests. So Failsafe plugin is better to use in integration test builds in for instance Hudson.
+The test report from Surefire plugin and Failsafe plugin follows the same format and are parsable by for instance Hudson.
 ```xml
 <profile>
   <id>run-tests</id>
@@ -165,7 +165,7 @@ The test report from Surefire plugin and Failsafe plugin follows the same format
 
 ## Execute tests from Eclipse
 First install the JICUnit Eclipse plugin, see [[Download and Install]].
-Configure the Container URL to launch the tests with at Preference->Java-JICUnit. Typically 'http://localhost:7001/jicunit/tests'
+Configure the Container URL to launch the tests with at Preference->Java->JICUnit. Typically 'http://localhost:7001/jicunit/tests'
 
 Right click any test package, test class or test method in the 'Package Explorer' and select the menu item called 'Run As->JICUnit Test (in-container)'
 
