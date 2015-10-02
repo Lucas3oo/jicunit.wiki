@@ -18,4 +18,4 @@ To run in-container tests from a phase in Maven just use Surefire or Failsafe pl
 The Eclipse plugin is really only a convenient way to set the system property.
 
 
-The JICUnit framework also has a web GUI front end for the runner. It is implemented with JSF 2.0 and PrimeFace and depends on EJB3, CDI and Servlet 3.0. The JICUnit framework is actually a web fragment.
+The JICUnit framework also has a web GUI front end for the runner. It is implemented with JSF 2.0 and PrimeFaces and depends on EJB3, CDI and Servlet 3.0. The JICUnit framework is actually a web fragment.
