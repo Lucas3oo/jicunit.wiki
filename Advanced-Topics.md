@@ -23,7 +23,7 @@ public class TestSampleJunit4OtherRunner {
 ```
 
 # Categories
-When working with categories then the the tests needs to be annotated with the JICUnit runner. The category suite class will as usual be annotated with the `org.junit.experimental.categories.Categories` runner.
+When working with categories then the tests needs to be annotated with the JICUnit runner. The category suite class will as usual be annotated with the `org.junit.experimental.categories.Categories` runner.
 
 Some sample suite:
 ```java
